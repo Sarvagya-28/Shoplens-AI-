@@ -1,0 +1,4 @@
+open_clip_torch>=2.26.0
+transformers>=4.42.0
+torch>=2.3.0
+

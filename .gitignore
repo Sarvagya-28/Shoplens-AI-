@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+.env
+data/index/*.faiss
+data/index/*.npy
+data/index/metadata.json
+data/index/products.json
+

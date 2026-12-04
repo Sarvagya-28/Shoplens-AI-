@@ -1,0 +1,2 @@
+"""ShopLens AI backend package."""
+

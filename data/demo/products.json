@@ -1,0 +1,242 @@
+[
+  {
+    "id": "p001",
+    "title": "White Running Shoes",
+    "category": "Shoes",
+    "image_path": "demo/images/p001-white-running-shoes.png",
+    "price": 89.0,
+    "brand": "Stride",
+    "description": "White Running Shoes from Stride, optimized for running, sport.",
+    "tags": [
+      "running",
+      "sport",
+      "mesh",
+      "white"
+    ]
+  },
+  {
+    "id": "p002",
+    "title": "Black Leather Chelsea Boots",
+    "category": "Shoes",
+    "image_path": "demo/images/p002-black-leather-chelsea-boots.png",
+    "price": 128.0,
+    "brand": "Northline",
+    "description": "Black Leather Chelsea Boots from Northline, optimized for boots, leather.",
+    "tags": [
+      "boots",
+      "leather",
+      "formal",
+      "black"
+    ]
+  },
+  {
+    "id": "p003",
+    "title": "Coral Summer Dress",
+    "category": "Dresses",
+    "image_path": "demo/images/p003-coral-summer-dress.png",
+    "price": 74.0,
+    "brand": "Aster",
+    "description": "Coral Summer Dress from Aster, optimized for dress, summer.",
+    "tags": [
+      "dress",
+      "summer",
+      "flowy",
+      "coral"
+    ]
+  },
+  {
+    "id": "p004",
+    "title": "Navy Denim Jacket",
+    "category": "Outerwear",
+    "image_path": "demo/images/p004-navy-denim-jacket.png",
+    "price": 96.0,
+    "brand": "Rivet",
+    "description": "Navy Denim Jacket from Rivet, optimized for jacket, denim.",
+    "tags": [
+      "jacket",
+      "denim",
+      "casual",
+      "navy"
+    ]
+  },
+  {
+    "id": "p005",
+    "title": "Forest Green Canvas Backpack",
+    "category": "Bags",
+    "image_path": "demo/images/p005-forest-green-canvas-backpack.png",
+    "price": 58.0,
+    "brand": "Trail",
+    "description": "Forest Green Canvas Backpack from Trail, optimized for bag, backpack.",
+    "tags": [
+      "bag",
+      "backpack",
+      "canvas",
+      "green"
+    ]
+  },
+  {
+    "id": "p006",
+    "title": "Tan Leather Tote Bag",
+    "category": "Bags",
+    "image_path": "demo/images/p006-tan-leather-tote-bag.png",
+    "price": 112.0,
+    "brand": "Harbor",
+    "description": "Tan Leather Tote Bag from Harbor, optimized for bag, tote.",
+    "tags": [
+      "bag",
+      "tote",
+      "leather",
+      "tan"
+    ]
+  },
+  {
+    "id": "p007",
+    "title": "Red Graphic Cotton T-Shirt",
+    "category": "Tops",
+    "image_path": "demo/images/p007-red-graphic-cotton-t-shirt.png",
+    "price": 29.0,
+    "brand": "Pixel",
+    "description": "Red Graphic Cotton T-Shirt from Pixel, optimized for shirt, cotton.",
+    "tags": [
+      "shirt",
+      "cotton",
+      "graphic",
+      "red"
+    ]
+  },
+  {
+    "id": "p008",
+    "title": "Sky Blue Oxford Shirt",
+    "category": "Tops",
+    "image_path": "demo/images/p008-sky-blue-oxford-shirt.png",
+    "price": 52.0,
+    "brand": "Atlas",
+    "description": "Sky Blue Oxford Shirt from Atlas, optimized for shirt, button.",
+    "tags": [
+      "shirt",
+      "button",
+      "formal",
+      "blue"
+    ]
+  },
+  {
+    "id": "p009",
+    "title": "Charcoal Slim Fit Jeans",
+    "category": "Bottoms",
+    "image_path": "demo/images/p009-charcoal-slim-fit-jeans.png",
+    "price": 68.0,
+    "brand": "Rivet",
+    "description": "Charcoal Slim Fit Jeans from Rivet, optimized for jeans, denim.",
+    "tags": [
+      "jeans",
+      "denim",
+      "slim",
+      "gray"
+    ]
+  },
+  {
+    "id": "p010",
+    "title": "Beige Pleated Midi Skirt",
+    "category": "Bottoms",
+    "image_path": "demo/images/p010-beige-pleated-midi-skirt.png",
+    "price": 63.0,
+    "brand": "Aster",
+    "description": "Beige Pleated Midi Skirt from Aster, optimized for skirt, pleated.",
+    "tags": [
+      "skirt",
+      "pleated",
+      "midi",
+      "beige"
+    ]
+  },
+  {
+    "id": "p011",
+    "title": "Rose Gold Minimal Watch",
+    "category": "Accessories",
+    "image_path": "demo/images/p011-rose-gold-minimal-watch.png",
+    "price": 149.0,
+    "brand": "Minute",
+    "description": "Rose Gold Minimal Watch from Minute, optimized for watch, minimal.",
+    "tags": [
+      "watch",
+      "minimal",
+      "metal",
+      "pink"
+    ]
+  },
+  {
+    "id": "p012",
+    "title": "Amber Square Sunglasses",
+    "category": "Accessories",
+    "image_path": "demo/images/p012-amber-square-sunglasses.png",
+    "price": 44.0,
+    "brand": "Sol",
+    "description": "Amber Square Sunglasses from Sol, optimized for sunglasses, square.",
+    "tags": [
+      "sunglasses",
+      "square",
+      "summer",
+      "amber"
+    ]
+  },
+  {
+    "id": "p013",
+    "title": "Ivory Knit Hoodie",
+    "category": "Outerwear",
+    "image_path": "demo/images/p013-ivory-knit-hoodie.png",
+    "price": 82.0,
+    "brand": "Loop",
+    "description": "Ivory Knit Hoodie from Loop, optimized for hoodie, knit.",
+    "tags": [
+      "hoodie",
+      "knit",
+      "casual",
+      "ivory"
+    ]
+  },
+  {
+    "id": "p014",
+    "title": "Purple Trail Running Shoes",
+    "category": "Shoes",
+    "image_path": "demo/images/p014-purple-trail-running-shoes.png",
+    "price": 94.0,
+    "brand": "Stride",
+    "description": "Purple Trail Running Shoes from Stride, optimized for running, shoe.",
+    "tags": [
+      "running",
+      "shoe",
+      "trail",
+      "purple"
+    ]
+  },
+  {
+    "id": "p015",
+    "title": "Olive Utility Cargo Pants",
+    "category": "Bottoms",
+    "image_path": "demo/images/p015-olive-utility-cargo-pants.png",
+    "price": 72.0,
+    "brand": "Field",
+    "description": "Olive Utility Cargo Pants from Field, optimized for cargo, pants.",
+    "tags": [
+      "cargo",
+      "pants",
+      "utility",
+      "olive"
+    ]
+  },
+  {
+    "id": "p016",
+    "title": "Yellow Floral Wrap Dress",
+    "category": "Dresses",
+    "image_path": "demo/images/p016-yellow-floral-wrap-dress.png",
+    "price": 79.0,
+    "brand": "Aster",
+    "description": "Yellow Floral Wrap Dress from Aster, optimized for dress, floral.",
+    "tags": [
+      "dress",
+      "floral",
+      "wrap",
+      "yellow"
+    ]
+  }
+]
